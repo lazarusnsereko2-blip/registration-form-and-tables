@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>User Registration Form</title>
+        <style>
+            body{
+                font-family:Georgia, 'Times New Roman', Times, serif
+                background:Arial, Helvetica, sans-serif #f4f6f8;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+            .container{
+                background: #f2f2f2;
+                padding: 25px 35px;
+                border-radius: 10px;
+                box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+                width: 350px;
+            }
+            h2{
+                text-align: center;
+                margin-bottom: 20px;
+            }
+            label{
+                font-weight: bold;
+                display: block;
+                margin-top: 10px;
+            }
+            input, select{
+                width: 100%;
+                padding: 8px;
+                margin-top: 5px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+            input:focus{
+                border-color: #007bff;
+                outline: none;
+            }
+
+            .gender{
+                display: flex;
+                gap: 10px;
+                margin-top: 5px;
+            }
+            .gender label{
+                font-weight:lighter;
+            }
+
+            button{
+                width: 100%;
+                margin-top: 15px;
+                padding: 10px;
+                background: #007bff;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+            button:hover{
+                background: #0056b3;
+            }
+            .login-link{
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            .login-link a {
+                text-decoration: none;
+                color: #007bff;
+            }
+
+            .login-link a:hover{
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Register</h2>
+
+            <form action="#" method="post">
+                <label>Surname</label>
+                <input type="text" name="surname" required>
+
+                <label>Date of Birth</label>
+                <input type="date" name="dob">
+
+                <label>Email</label>
+                <input type="email" name="eamil" required>
+
+                <label>Password</label>
+                <input type="password" name="password" required>
+
+                <label>Phone</label>
+                <input type="phone" name="phone" required>
+
+                <label>Gender</label>
+                <div class="Gender">
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </div> <br>
+
+                <label>Country</label>
+                <select name="Country">
+                    <option value="">Select Country</option>
+                    <option value="Uganda">Uganda</option>
+                    <option value="Kenya">Kenya</option>
+                    <option value="Tanzania">Tanzania</option>
+                    <option value="Rwanda">Rwanda</option>
+                </select>
+                <button type="submit">Register</button>
+            </form>
+            <div class="login-link">
+                <p>Already have an account? <a href="#">Login</a></p>
+            </div>
+        </div>
+        <br>
+        
+        <table>
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="fullname" required></td>
+            </tr>
+
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email" required></td>
+            </tr>
+
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" name="password" required></td>
+            </tr>
+
+            <tr>
+                <td>Comfirm Password:</td>
+                <td><input type="password" name="comfrim_password" required></td>
+            </tr>
+
+            <tr>
+                <td>Date of Birth:</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="male">Male
+                    <input type="radio" name="gender" value="female">Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Phone:</td>
+                <td><input type="text" name="Phone"></td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="Register" class="button">
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>
